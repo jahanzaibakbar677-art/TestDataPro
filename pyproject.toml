@@ -1,0 +1,25 @@
+[project]
+name = "testdatapro"
+version = "1.0.0"
+description = "Test data generation and management framework"
+requires-python = ">=3.10"
+
+[project.scripts]
+testdatapro = "testdatapro.cli:main"
+
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["testdatapro*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

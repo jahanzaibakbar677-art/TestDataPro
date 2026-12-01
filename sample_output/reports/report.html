@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TestDataPro Report</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Arial, sans-serif; margin: 2rem; color: #1a1a1a; }
+  h1 { margin-bottom: 0; }
+  .meta { color: #666; margin-bottom: 1.5rem; }
+  h2 { margin-top: 2rem; border-bottom: 2px solid #eee; padding-bottom: .25rem; }
+  table { border-collapse: collapse; margin-top: .5rem; }
+  th { background: #f4f4f4; text-align: left; }
+  .stat { display: inline-block; margin-right: 2rem; }
+  .stat .n { font-size: 1.6rem; font-weight: bold; display: block; }
+</style>
+</head>
+<body>
+<h1>TestDataPro Generation Report</h1>
+<div class="meta">Generated: 2026-11-26T16:47:23.653864+00:00 &middot; Seed: 42</div>
+
+<div>
+  <div class="stat"><span class="n">165</span>Total records</div>
+  <div class="stat"><span class="n">33</span>Invalid records</div>
+  <div class="stat"><span class="n">34</span>Edge cases injected</div>
+</div>
+
+<h2>Dataset sizes</h2>
+<table border='1' cellpadding='6' cellspacing='0'><thead><tr><th>Entity</th><th>Records</th></tr></thead><tbody><tr><td>users</td><td>30</td></tr><tr><td>products</td><td>15</td></tr><tr><td>orders</td><td>60</td></tr><tr><td>transactions</td><td>60</td></tr></tbody></table>
+
+<h2>Edge cases injected</h2>
+<table border='1' cellpadding='6' cellspacing='0'><thead><tr><th>Scenario</th><th>Records touched</th></tr></thead><tbody><tr><td>missing_values</td><td>17</td></tr><tr><td>invalid_emails</td><td>3</td></tr><tr><td>negative_values</td><td>14</td></tr></tbody></table>
+
+<h2>Masking operations</h2>
+<table border='1' cellpadding='6' cellspacing='0'><thead><tr><th>Entity</th><th>Field</th><th>Values masked</th></tr></thead><tbody><tr><td>users</td><td>email</td><td>29</td></tr><tr><td>users</td><td>phone</td><td>30</td></tr></tbody></table>
+
+<h2>Validation results</h2>
+<p>Total errors: 34 &middot; Invalid records: 33</p>
+<table border='1' cellpadding='6' cellspacing='0'><thead><tr><th>Entity</th><th>Error count</th></tr></thead><tbody><tr><td>users</td><td>6</td></tr><tr><td>products</td><td>4</td></tr><tr><td>orders</td><td>12</td></tr><tr><td>transactions</td><td>12</td></tr></tbody></table>
+
+<h2>Export locations</h2>
+<table border='1' cellpadding='6' cellspacing='0'><thead><tr><th>Format</th><th>Location</th></tr></thead><tbody><tr><td>csv</td><td>{"users": "sample_output/exports/csv/users.csv", "products": "sample_output/exports/csv/products.csv", "orders": "sample_output/exports/csv/orders.csv", "transactions": "sample_output/exports/csv/transactions.csv"}</td></tr><tr><td>json</td><td>sample_output/exports/json/dataset.json</td></tr><tr><td>sqlite</td><td>sample_output/exports/sqlite/dataset.db</td></tr></tbody></table>
+
+</body>
+</html>

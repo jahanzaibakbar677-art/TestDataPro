@@ -1,0 +1,249 @@
+{
+  "generated_at": "2026-11-26T16:47:23.653864+00:00",
+  "seed": 42,
+  "records_generated": {
+    "users": 30,
+    "products": 15,
+    "orders": 60,
+    "transactions": 60
+  },
+  "total_records": 165,
+  "edge_cases_injected": {
+    "missing_values": 17,
+    "invalid_emails": 3,
+    "negative_values": 14
+  },
+  "masking_operations": {
+    "users": {
+      "email": 29,
+      "phone": 30
+    }
+  },
+  "validation": {
+    "error_count": 34,
+    "invalid_record_count": 33,
+    "errors_by_entity": {
+      "users": 6,
+      "products": 4,
+      "orders": 12,
+      "transactions": 12
+    },
+    "errors": [
+      {
+        "entity": "users",
+        "record_id": "USR-000001",
+        "field": "email",
+        "message": "invalid email format: 'm******@domain'"
+      },
+      {
+        "entity": "users",
+        "record_id": "USR-000005",
+        "field": "email",
+        "message": "invalid email format: 'not-an-email'"
+      },
+      {
+        "entity": "users",
+        "record_id": "USR-000009",
+        "field": "city",
+        "message": "required field is null"
+      },
+      {
+        "entity": "users",
+        "record_id": "USR-000020",
+        "field": "email",
+        "message": "required field is null"
+      },
+      {
+        "entity": "users",
+        "record_id": "USR-000024",
+        "field": "city",
+        "message": "required field is null"
+      },
+      {
+        "entity": "users",
+        "record_id": "USR-000028",
+        "field": "email",
+        "message": "invalid email format: 'm******@domain'"
+      },
+      {
+        "entity": "products",
+        "record_id": "PRD-000003",
+        "field": "price",
+        "message": "value -150.64 is below minimum 0"
+      },
+      {
+        "entity": "products",
+        "record_id": "PRD-000009",
+        "field": "category",
+        "message": "required field is null"
+      },
+      {
+        "entity": "products",
+        "record_id": "PRD-000011",
+        "field": "name",
+        "message": "required field is null"
+      },
+      {
+        "entity": "products",
+        "record_id": "PRD-000014",
+        "field": "stock_quantity",
+        "message": "value -22 is below minimum 0"
+      },
+      {
+        "entity": "orders",
+        "record_id": "ORD-000004",
+        "field": "status",
+        "message": "required field is null"
+      },
+      {
+        "entity": "orders",
+        "record_id": "ORD-000008",
+        "field": "status",
+        "message": "required field is null"
+      },
+      {
+        "entity": "orders",
+        "record_id": "ORD-000011",
+        "field": "status",
+        "message": "required field is null"
+      },
+      {
+        "entity": "orders",
+        "record_id": "ORD-000013",
+        "field": "quantity",
+        "message": "value -2 is below minimum 1"
+      },
+      {
+        "entity": "orders",
+        "record_id": "ORD-000016",
+        "field": "status",
+        "message": "required field is null"
+      },
+      {
+        "entity": "orders",
+        "record_id": "ORD-000021",
+        "field": "quantity",
+        "message": "value -5 is below minimum 1"
+      },
+      {
+        "entity": "orders",
+        "record_id": "ORD-000035",
+        "field": "total_amount",
+        "message": "value -1860.16 is below minimum 0"
+      },
+      {
+        "entity": "orders",
+        "record_id": "ORD-000041",
+        "field": "unit_price",
+        "message": "value -981.2 is below minimum 0"
+      },
+      {
+        "entity": "orders",
+        "record_id": "ORD-000042",
+        "field": "status",
+        "message": "required field is null"
+      },
+      {
+        "entity": "orders",
+        "record_id": "ORD-000044",
+        "field": "unit_price",
+        "message": "value -280.76 is below minimum 0"
+      },
+      {
+        "entity": "orders",
+        "record_id": "ORD-000050",
+        "field": "status",
+        "message": "required field is null"
+      },
+      {
+        "entity": "orders",
+        "record_id": "ORD-000057",
+        "field": "quantity",
+        "message": "value -3 is below minimum 1"
+      },
+      {
+        "entity": "transactions",
+        "record_id": "TXN-000001",
+        "field": "status",
+        "message": "required field is null"
+      },
+      {
+        "entity": "transactions",
+        "record_id": "TXN-000002",
+        "field": "amount",
+        "message": "value -925.79 is below minimum 0"
+      },
+      {
+        "entity": "transactions",
+        "record_id": "TXN-000010",
+        "field": "amount",
+        "message": "value -1849.4 is below minimum 0"
+      },
+      {
+        "entity": "transactions",
+        "record_id": "TXN-000011",
+        "field": "amount",
+        "message": "value -4906.0 is below minimum 0"
+      },
+      {
+        "entity": "transactions",
+        "record_id": "TXN-000012",
+        "field": "payment_method",
+        "message": "required field is null"
+      },
+      {
+        "entity": "transactions",
+        "record_id": "TXN-000014",
+        "field": "payment_method",
+        "message": "required field is null"
+      },
+      {
+        "entity": "transactions",
+        "record_id": "TXN-000017",
+        "field": "amount",
+        "message": "value -981.2 is below minimum 0"
+      },
+      {
+        "entity": "transactions",
+        "record_id": "TXN-000018",
+        "field": "status",
+        "message": "required field is null"
+      },
+      {
+        "entity": "transactions",
+        "record_id": "TXN-000024",
+        "field": "amount",
+        "message": "value -4623.5 is below minimum 0"
+      },
+      {
+        "entity": "transactions",
+        "record_id": "TXN-000027",
+        "field": "payment_method",
+        "message": "required field is null"
+      },
+      {
+        "entity": "transactions",
+        "record_id": "TXN-000027",
+        "field": "amount",
+        "message": "value -1406.4 is below minimum 0"
+      },
+      {
+        "entity": "transactions",
+        "record_id": "TXN-000047",
+        "field": "payment_method",
+        "message": "required field is null"
+      }
+    ]
+  },
+  "invalid_record_count": 33,
+  "export_locations": {
+    "csv": {
+      "users": "sample_output/exports/csv/users.csv",
+      "products": "sample_output/exports/csv/products.csv",
+      "orders": "sample_output/exports/csv/orders.csv",
+      "transactions": "sample_output/exports/csv/transactions.csv"
+    },
+    "json": "sample_output/exports/json/dataset.json",
+    "sqlite": "sample_output/exports/sqlite/dataset.db"
+  }
+}

@@ -1,0 +1,1630 @@
+{
+  "users": [
+    {
+      "user_id": "USR-000001",
+      "first_name": "Linda",
+      "last_name": "Johnson",
+      "email": "m******@domain",
+      "phone": "XXX-XXX-XX35",
+      "address": "4606 Pine Ave",
+      "city": "Auburn",
+      "state": "WA",
+      "zip_code": "28289",
+      "country": "FR",
+      "signup_date": "2021-12-23",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000002",
+      "first_name": "Robert",
+      "last_name": "Johnson",
+      "email": "r**************@demo-mail.net",
+      "phone": "XXX-XXX-XX28",
+      "address": "3682 Pine Ln",
+      "city": "Franklin",
+      "state": "TN",
+      "zip_code": "88907",
+      "country": "US",
+      "signup_date": "2025-09-15",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000003",
+      "first_name": "Omar",
+      "last_name": "Moore",
+      "email": "o**********@inbox.example",
+      "phone": "XXX-XXX-XX47",
+      "address": "206 Highland Ct",
+      "city": "Oakland",
+      "state": "CA",
+      "zip_code": "30926",
+      "country": "FR",
+      "signup_date": "2023-06-01",
+      "status": "suspended"
+    },
+    {
+      "user_id": "USR-000004",
+      "first_name": "Nancy",
+      "last_name": "Miller",
+      "email": "n************@sample-mail.org",
+      "phone": "XXX-XXX-XX27",
+      "address": "6324 Oak Blvd",
+      "city": "Franklin",
+      "state": "TN",
+      "zip_code": "55082",
+      "country": "DE",
+      "signup_date": "2022-05-27",
+      "status": "suspended"
+    },
+    {
+      "user_id": "USR-000005",
+      "first_name": "Anthony",
+      "last_name": "Garcia",
+      "email": "not-an-email",
+      "phone": "XXX-XXX-XX39",
+      "address": "4903 Birch Dr",
+      "city": "Greenville",
+      "state": "SC",
+      "zip_code": "91070",
+      "country": "GB",
+      "signup_date": "2021-07-07",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000006",
+      "first_name": "Charles",
+      "last_name": "Garcia",
+      "email": "c**************@inbox.example",
+      "phone": "XXX-XXX-XX77",
+      "address": "3914 Birch St",
+      "city": "Dover",
+      "state": "DE",
+      "zip_code": "59823",
+      "country": "GB",
+      "signup_date": "2022-10-29",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000007",
+      "first_name": "Susan",
+      "last_name": "Moore",
+      "email": "s***********@mailbox.test",
+      "phone": "XXX-XXX-XX16",
+      "address": "1269 River Dr",
+      "city": "Auburn",
+      "state": "WA",
+      "zip_code": "32431",
+      "country": "DE",
+      "signup_date": "2024-01-11",
+      "status": "suspended"
+    },
+    {
+      "user_id": "USR-000008",
+      "first_name": "Ivan",
+      "last_name": "Anderson",
+      "email": "i*************@example.com",
+      "phone": "XXX-XXX-XX86",
+      "address": "5413 Birch Ct",
+      "city": "Bristol",
+      "state": "CT",
+      "zip_code": "17331",
+      "country": "CA",
+      "signup_date": "2021-09-29",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000009",
+      "first_name": "Priya",
+      "last_name": "Lee",
+      "email": "p*********@sample-mail.org",
+      "phone": "XXX-XXX-XX97",
+      "address": "8279 Lake Dr",
+      "city": null,
+      "state": "IA",
+      "zip_code": "70142",
+      "country": "CA",
+      "signup_date": "2023-12-13",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000010",
+      "first_name": "Margaret",
+      "last_name": "Mueller",
+      "email": "m*****************@example.com",
+      "phone": "XXX-XXX-XX96",
+      "address": "6030 Pine Ave",
+      "city": "Fairview",
+      "state": "NC",
+      "zip_code": "76784",
+      "country": "AU",
+      "signup_date": "2022-09-19",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000011",
+      "first_name": "Margaret",
+      "last_name": "Haddad",
+      "email": "m****************@sample-mail.org",
+      "phone": "XXX-XXX-XX88",
+      "address": "6404 Lake Ln",
+      "city": "Franklin",
+      "state": "TN",
+      "zip_code": "71348",
+      "country": "DE",
+      "signup_date": "2022-04-15",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000012",
+      "first_name": "Yuki",
+      "last_name": "Moore",
+      "email": "y***********@inbox.example",
+      "phone": "XXX-XXX-XX15",
+      "address": "5673 Oak Blvd",
+      "city": "Oakland",
+      "state": "CA",
+      "zip_code": "66985",
+      "country": "CA",
+      "signup_date": "2026-08-13",
+      "status": "inactive"
+    },
+    {
+      "user_id": "USR-000013",
+      "first_name": "Fatima",
+      "last_name": "Miller",
+      "email": "f**************@mailbox.test",
+      "phone": "XXX-XXX-XX46",
+      "address": "4989 Birch Dr",
+      "city": "Dover",
+      "state": "DE",
+      "zip_code": "76540",
+      "country": "DE",
+      "signup_date": "2021-01-03",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000014",
+      "first_name": "Wei",
+      "last_name": "Johnson",
+      "email": "w************@example.com",
+      "phone": "XXX-XXX-XX95",
+      "address": "6047 Church Ct",
+      "city": "Franklin",
+      "state": "TN",
+      "zip_code": "50306",
+      "country": "CA",
+      "signup_date": "2021-11-19",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000015",
+      "first_name": "Wei",
+      "last_name": "Jones",
+      "email": "w**********@inbox.example",
+      "phone": "XXX-XXX-XX42",
+      "address": "8827 Highland Ave",
+      "city": "Oakland",
+      "state": "CA",
+      "zip_code": "26828",
+      "country": "FR",
+      "signup_date": "2025-09-30",
+      "status": "suspended"
+    },
+    {
+      "user_id": "USR-000016",
+      "first_name": "Yuki",
+      "last_name": "Gonzalez",
+      "email": "y**************@inbox.example",
+      "phone": "XXX-XXX-XX82",
+      "address": "5207 Lake Dr",
+      "city": "Auburn",
+      "state": "WA",
+      "zip_code": "95180",
+      "country": "GB",
+      "signup_date": "2023-10-13",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000017",
+      "first_name": "Nancy",
+      "last_name": "Johnson",
+      "email": "n**************@example.com",
+      "phone": "XXX-XXX-XX64",
+      "address": "9175 Pine Ln",
+      "city": "Arlington",
+      "state": "VA",
+      "zip_code": "38864",
+      "country": "US",
+      "signup_date": "2023-07-27",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000018",
+      "first_name": "Robert",
+      "last_name": "Perez",
+      "email": "r*************@mailbox.test",
+      "phone": "XXX-XXX-XX55",
+      "address": "8523 Pine Blvd",
+      "city": "Franklin",
+      "state": "TN",
+      "zip_code": "97684",
+      "country": "AU",
+      "signup_date": "2026-04-21",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000019",
+      "first_name": "Amina",
+      "last_name": "Clark",
+      "email": "a************@inbox.example",
+      "phone": "XXX-XXX-XX87",
+      "address": "1645 Oak Dr",
+      "city": "Clinton",
+      "state": "IA",
+      "zip_code": "66498",
+      "country": "GB",
+      "signup_date": "2022-02-08",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000020",
+      "first_name": "Nancy",
+      "last_name": "Miller",
+      "email": null,
+      "phone": "XXX-XXX-XX79",
+      "address": "3239 Pine Ln",
+      "city": "Clinton",
+      "state": "IA",
+      "zip_code": "68800",
+      "country": "CA",
+      "signup_date": "2023-10-21",
+      "status": "inactive"
+    },
+    {
+      "user_id": "USR-000021",
+      "first_name": "John",
+      "last_name": "Lewis",
+      "email": "j***********@example.com",
+      "phone": "XXX-XXX-XX72",
+      "address": "9116 Oak St",
+      "city": "Oakland",
+      "state": "CA",
+      "zip_code": "95477",
+      "country": "DE",
+      "signup_date": "2022-11-13",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000022",
+      "first_name": "Amina",
+      "last_name": "Wilson",
+      "email": "a*************@example.com",
+      "phone": "XXX-XXX-XX54",
+      "address": "6670 Church St",
+      "city": "Dover",
+      "state": "DE",
+      "zip_code": "31579",
+      "country": "AU",
+      "signup_date": "2024-03-14",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000023",
+      "first_name": "Ivan",
+      "last_name": "Khan",
+      "email": "i**********@demo-mail.net",
+      "phone": "XXX-XXX-XX38",
+      "address": "3211 Elm Ave",
+      "city": "Georgetown",
+      "state": "TX",
+      "zip_code": "17665",
+      "country": "DE",
+      "signup_date": "2021-08-23",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000024",
+      "first_name": "Amina",
+      "last_name": "Nguyen",
+      "email": "a*************@mailbox.test",
+      "phone": "XXX-XXX-XX13",
+      "address": "8801 Cedar St",
+      "city": null,
+      "state": "DE",
+      "zip_code": "76562",
+      "country": "US",
+      "signup_date": "2023-08-22",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000025",
+      "first_name": "Priya",
+      "last_name": "Thomas",
+      "email": "p*************@demo-mail.net",
+      "phone": "XXX-XXX-XX83",
+      "address": "9840 Maple Ln",
+      "city": "Arlington",
+      "state": "VA",
+      "zip_code": "20745",
+      "country": "AU",
+      "signup_date": "2023-12-05",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000026",
+      "first_name": "Daniel",
+      "last_name": "Thomas",
+      "email": "d**************@inbox.example",
+      "phone": "XXX-XXX-XX88",
+      "address": "6584 Cedar Dr",
+      "city": "Salem",
+      "state": "OR",
+      "zip_code": "94607",
+      "country": "GB",
+      "signup_date": "2021-02-08",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000027",
+      "first_name": "Priya",
+      "last_name": "Miller",
+      "email": "p*************@sample-mail.org",
+      "phone": "XXX-XXX-XX02",
+      "address": "8908 Pine Ln",
+      "city": "Franklin",
+      "state": "TN",
+      "zip_code": "44760",
+      "country": "CA",
+      "signup_date": "2025-02-22",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000028",
+      "first_name": "Donald",
+      "last_name": "Okafor",
+      "email": "m******@domain",
+      "phone": "XXX-XXX-XX86",
+      "address": "5056 River Ct",
+      "city": "Auburn",
+      "state": "WA",
+      "zip_code": "95717",
+      "country": "DE",
+      "signup_date": "2024-05-11",
+      "status": "suspended"
+    },
+    {
+      "user_id": "USR-000029",
+      "first_name": "Michael",
+      "last_name": "Rodriguez",
+      "email": "m******************@sample-mail.org",
+      "phone": "XXX-XXX-XX50",
+      "address": "1991 Church St",
+      "city": "Salem",
+      "state": "OR",
+      "zip_code": "82512",
+      "country": "CA",
+      "signup_date": "2024-11-05",
+      "status": "active"
+    },
+    {
+      "user_id": "USR-000030",
+      "first_name": "Thomas",
+      "last_name": "Nguyen",
+      "email": "t**************@inbox.example",
+      "phone": "XXX-XXX-XX58",
+      "address": "4214 Church Ct",
+      "city": "Riverside",
+      "state": "CA",
+      "zip_code": "16658",
+      "country": "US",
+      "signup_date": "2024-09-28",
+      "status": "inactive"
+    }
+  ],
+  "products": [
+    {
+      "product_id": "PRD-000001",
+      "name": "Classic Scarf",
+      "category": "clothing",
+      "price": 264.16,
+      "stock_quantity": 361,
+      "status": "active"
+    },
+    {
+      "product_id": "PRD-000002",
+      "name": "Wireless Webcam",
+      "category": "electronics",
+      "price": 78.01,
+      "stock_quantity": 18,
+      "status": "active"
+    },
+    {
+      "product_id": "PRD-000003",
+      "name": "Wireless Jacket",
+      "category": "clothing",
+      "price": -150.64,
+      "stock_quantity": 157,
+      "status": "active"
+    },
+    {
+      "product_id": "PRD-000004",
+      "name": "Premium Water Bottle",
+      "category": "sports",
+      "price": 972.27,
+      "stock_quantity": 107,
+      "status": "active"
+    },
+    {
+      "product_id": "PRD-000005",
+      "name": "Ultra Guidebook",
+      "category": "books",
+      "price": 355.61,
+      "stock_quantity": 498,
+      "status": "active"
+    },
+    {
+      "product_id": "PRD-000006",
+      "name": "Wireless Speaker",
+      "category": "electronics",
+      "price": 930.08,
+      "stock_quantity": 451,
+      "status": "active"
+    },
+    {
+      "product_id": "PRD-000007",
+      "name": "Smart Speaker",
+      "category": "electronics",
+      "price": 924.7,
+      "stock_quantity": 136,
+      "status": "active"
+    },
+    {
+      "product_id": "PRD-000008",
+      "name": "Premium Guidebook",
+      "category": "books",
+      "price": 384.38,
+      "stock_quantity": 113,
+      "status": "active"
+    },
+    {
+      "product_id": "PRD-000009",
+      "name": "Portable Dumbbell Set",
+      "category": null,
+      "price": 351.6,
+      "stock_quantity": 12,
+      "status": "active"
+    },
+    {
+      "product_id": "PRD-000010",
+      "name": "Compact Pillow",
+      "category": "home",
+      "price": 280.76,
+      "stock_quantity": 179,
+      "status": "active"
+    },
+    {
+      "product_id": "PRD-000011",
+      "name": null,
+      "category": "home",
+      "price": 981.2,
+      "stock_quantity": 480,
+      "status": "active"
+    },
+    {
+      "product_id": "PRD-000012",
+      "name": "Essential Board Game",
+      "category": "toys",
+      "price": 263.42,
+      "stock_quantity": 19,
+      "status": "active"
+    },
+    {
+      "product_id": "PRD-000013",
+      "name": "Heavy-Duty Rug",
+      "category": "home",
+      "price": 729.35,
+      "stock_quantity": 310,
+      "status": "discontinued"
+    },
+    {
+      "product_id": "PRD-000014",
+      "name": "Portable Charger",
+      "category": "electronics",
+      "price": 899.8,
+      "stock_quantity": -22,
+      "status": "active"
+    },
+    {
+      "product_id": "PRD-000015",
+      "name": "Ultra Speaker",
+      "category": "electronics",
+      "price": 925.79,
+      "stock_quantity": 186,
+      "status": "active"
+    }
+  ],
+  "orders": [
+    {
+      "order_id": "ORD-000001",
+      "user_id": "USR-000022",
+      "product_id": "PRD-000015",
+      "quantity": 3,
+      "unit_price": 925.79,
+      "total_amount": 2777.37,
+      "order_date": "2025-10-04",
+      "status": "pending"
+    },
+    {
+      "order_id": "ORD-000002",
+      "user_id": "USR-000004",
+      "product_id": "PRD-000012",
+      "quantity": 3,
+      "unit_price": 263.42,
+      "total_amount": 790.26,
+      "order_date": "2026-11-04",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000003",
+      "user_id": "USR-000014",
+      "product_id": "PRD-000006",
+      "quantity": 4,
+      "unit_price": 930.08,
+      "total_amount": 3720.32,
+      "order_date": "2025-08-28",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000004",
+      "user_id": "USR-000007",
+      "product_id": "PRD-000007",
+      "quantity": 4,
+      "unit_price": 924.7,
+      "total_amount": 3698.8,
+      "order_date": "2024-12-22",
+      "status": null
+    },
+    {
+      "order_id": "ORD-000005",
+      "user_id": "USR-000010",
+      "product_id": "PRD-000007",
+      "quantity": 5,
+      "unit_price": 924.7,
+      "total_amount": 4623.5,
+      "order_date": "2024-01-01",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000006",
+      "user_id": "USR-000007",
+      "product_id": "PRD-000007",
+      "quantity": 5,
+      "unit_price": 924.7,
+      "total_amount": 4623.5,
+      "order_date": "2025-10-21",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000007",
+      "user_id": "USR-000015",
+      "product_id": "PRD-000011",
+      "quantity": 2,
+      "unit_price": 981.2,
+      "total_amount": 1962.4,
+      "order_date": "2026-11-12",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000008",
+      "user_id": "USR-000029",
+      "product_id": "PRD-000013",
+      "quantity": 2,
+      "unit_price": 729.35,
+      "total_amount": 1458.7,
+      "order_date": "2024-06-22",
+      "status": null
+    },
+    {
+      "order_id": "ORD-000009",
+      "user_id": "USR-000022",
+      "product_id": "PRD-000011",
+      "quantity": 5,
+      "unit_price": 981.2,
+      "total_amount": 4906.0,
+      "order_date": "2025-11-17",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000010",
+      "user_id": "USR-000025",
+      "product_id": "PRD-000004",
+      "quantity": 3,
+      "unit_price": 972.27,
+      "total_amount": 2916.81,
+      "order_date": "2025-04-05",
+      "status": "shipped"
+    },
+    {
+      "order_id": "ORD-000011",
+      "user_id": "USR-000005",
+      "product_id": "PRD-000001",
+      "quantity": 1,
+      "unit_price": 264.16,
+      "total_amount": 264.16,
+      "order_date": "2025-05-16",
+      "status": null
+    },
+    {
+      "order_id": "ORD-000012",
+      "user_id": "USR-000020",
+      "product_id": "PRD-000014",
+      "quantity": 1,
+      "unit_price": 899.8,
+      "total_amount": 899.8,
+      "order_date": "2026-07-21",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000013",
+      "user_id": "USR-000021",
+      "product_id": "PRD-000010",
+      "quantity": -2,
+      "unit_price": 280.76,
+      "total_amount": 561.52,
+      "order_date": "2026-02-25",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000014",
+      "user_id": "USR-000008",
+      "product_id": "PRD-000003",
+      "quantity": 1,
+      "unit_price": 150.64,
+      "total_amount": 150.64,
+      "order_date": "2024-08-06",
+      "status": "pending"
+    },
+    {
+      "order_id": "ORD-000015",
+      "user_id": "USR-000008",
+      "product_id": "PRD-000003",
+      "quantity": 5,
+      "unit_price": 150.64,
+      "total_amount": 753.2,
+      "order_date": "2026-08-09",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000016",
+      "user_id": "USR-000008",
+      "product_id": "PRD-000015",
+      "quantity": 1,
+      "unit_price": 925.79,
+      "total_amount": 925.79,
+      "order_date": "2026-07-23",
+      "status": null
+    },
+    {
+      "order_id": "ORD-000017",
+      "user_id": "USR-000015",
+      "product_id": "PRD-000011",
+      "quantity": 5,
+      "unit_price": 981.2,
+      "total_amount": 4906.0,
+      "order_date": "2025-10-11",
+      "status": "cancelled"
+    },
+    {
+      "order_id": "ORD-000018",
+      "user_id": "USR-000029",
+      "product_id": "PRD-000008",
+      "quantity": 5,
+      "unit_price": 384.38,
+      "total_amount": 1921.9,
+      "order_date": "2026-10-30",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000019",
+      "user_id": "USR-000030",
+      "product_id": "PRD-000009",
+      "quantity": 4,
+      "unit_price": 351.6,
+      "total_amount": 1406.4,
+      "order_date": "2024-11-21",
+      "status": "pending"
+    },
+    {
+      "order_id": "ORD-000020",
+      "user_id": "USR-000016",
+      "product_id": "PRD-000008",
+      "quantity": 3,
+      "unit_price": 384.38,
+      "total_amount": 1153.14,
+      "order_date": "2025-05-21",
+      "status": "shipped"
+    },
+    {
+      "order_id": "ORD-000021",
+      "user_id": "USR-000009",
+      "product_id": "PRD-000013",
+      "quantity": -5,
+      "unit_price": 729.35,
+      "total_amount": 3646.75,
+      "order_date": "2026-09-19",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000022",
+      "user_id": "USR-000009",
+      "product_id": "PRD-000008",
+      "quantity": 1,
+      "unit_price": 384.38,
+      "total_amount": 384.38,
+      "order_date": "2025-08-08",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000023",
+      "user_id": "USR-000011",
+      "product_id": "PRD-000006",
+      "quantity": 5,
+      "unit_price": 930.08,
+      "total_amount": 4650.4,
+      "order_date": "2024-06-14",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000024",
+      "user_id": "USR-000008",
+      "product_id": "PRD-000007",
+      "quantity": 2,
+      "unit_price": 924.7,
+      "total_amount": 1849.4,
+      "order_date": "2025-03-14",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000025",
+      "user_id": "USR-000014",
+      "product_id": "PRD-000006",
+      "quantity": 5,
+      "unit_price": 930.08,
+      "total_amount": 4650.4,
+      "order_date": "2026-08-12",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000026",
+      "user_id": "USR-000007",
+      "product_id": "PRD-000014",
+      "quantity": 4,
+      "unit_price": 899.8,
+      "total_amount": 3599.2,
+      "order_date": "2026-03-08",
+      "status": "shipped"
+    },
+    {
+      "order_id": "ORD-000027",
+      "user_id": "USR-000019",
+      "product_id": "PRD-000012",
+      "quantity": 1,
+      "unit_price": 263.42,
+      "total_amount": 263.42,
+      "order_date": "2026-02-18",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000028",
+      "user_id": "USR-000012",
+      "product_id": "PRD-000005",
+      "quantity": 4,
+      "unit_price": 355.61,
+      "total_amount": 1422.44,
+      "order_date": "2026-05-08",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000029",
+      "user_id": "USR-000024",
+      "product_id": "PRD-000009",
+      "quantity": 5,
+      "unit_price": 351.6,
+      "total_amount": 1758.0,
+      "order_date": "2025-03-27",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000030",
+      "user_id": "USR-000009",
+      "product_id": "PRD-000007",
+      "quantity": 4,
+      "unit_price": 924.7,
+      "total_amount": 3698.8,
+      "order_date": "2024-02-29",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000031",
+      "user_id": "USR-000022",
+      "product_id": "PRD-000011",
+      "quantity": 4,
+      "unit_price": 981.2,
+      "total_amount": 3924.8,
+      "order_date": "2024-12-04",
+      "status": "shipped"
+    },
+    {
+      "order_id": "ORD-000032",
+      "user_id": "USR-000030",
+      "product_id": "PRD-000003",
+      "quantity": 5,
+      "unit_price": 150.64,
+      "total_amount": 753.2,
+      "order_date": "2024-02-25",
+      "status": "shipped"
+    },
+    {
+      "order_id": "ORD-000033",
+      "user_id": "USR-000019",
+      "product_id": "PRD-000010",
+      "quantity": 1,
+      "unit_price": 280.76,
+      "total_amount": 280.76,
+      "order_date": "2024-06-20",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000034",
+      "user_id": "USR-000005",
+      "product_id": "PRD-000014",
+      "quantity": 4,
+      "unit_price": 899.8,
+      "total_amount": 3599.2,
+      "order_date": "2025-01-07",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000035",
+      "user_id": "USR-000013",
+      "product_id": "PRD-000006",
+      "quantity": 2,
+      "unit_price": 930.08,
+      "total_amount": -1860.16,
+      "order_date": "2026-07-20",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000036",
+      "user_id": "USR-000025",
+      "product_id": "PRD-000015",
+      "quantity": 4,
+      "unit_price": 925.79,
+      "total_amount": 3703.16,
+      "order_date": "2025-07-23",
+      "status": "pending"
+    },
+    {
+      "order_id": "ORD-000037",
+      "user_id": "USR-000027",
+      "product_id": "PRD-000007",
+      "quantity": 3,
+      "unit_price": 924.7,
+      "total_amount": 2774.1,
+      "order_date": "2024-06-16",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000038",
+      "user_id": "USR-000024",
+      "product_id": "PRD-000009",
+      "quantity": 1,
+      "unit_price": 351.6,
+      "total_amount": 351.6,
+      "order_date": "2025-12-17",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000039",
+      "user_id": "USR-000003",
+      "product_id": "PRD-000013",
+      "quantity": 1,
+      "unit_price": 729.35,
+      "total_amount": 729.35,
+      "order_date": "2024-03-04",
+      "status": "cancelled"
+    },
+    {
+      "order_id": "ORD-000040",
+      "user_id": "USR-000007",
+      "product_id": "PRD-000014",
+      "quantity": 1,
+      "unit_price": 899.8,
+      "total_amount": 899.8,
+      "order_date": "2024-11-08",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000041",
+      "user_id": "USR-000016",
+      "product_id": "PRD-000011",
+      "quantity": 1,
+      "unit_price": -981.2,
+      "total_amount": 981.2,
+      "order_date": "2025-03-22",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000042",
+      "user_id": "USR-000009",
+      "product_id": "PRD-000013",
+      "quantity": 3,
+      "unit_price": 729.35,
+      "total_amount": 2188.05,
+      "order_date": "2024-12-09",
+      "status": null
+    },
+    {
+      "order_id": "ORD-000043",
+      "user_id": "USR-000024",
+      "product_id": "PRD-000012",
+      "quantity": 1,
+      "unit_price": 263.42,
+      "total_amount": 263.42,
+      "order_date": "2024-12-01",
+      "status": "cancelled"
+    },
+    {
+      "order_id": "ORD-000044",
+      "user_id": "USR-000004",
+      "product_id": "PRD-000010",
+      "quantity": 1,
+      "unit_price": -280.76,
+      "total_amount": 280.76,
+      "order_date": "2025-09-30",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000045",
+      "user_id": "USR-000030",
+      "product_id": "PRD-000007",
+      "quantity": 4,
+      "unit_price": 924.7,
+      "total_amount": 3698.8,
+      "order_date": "2025-02-10",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000046",
+      "user_id": "USR-000023",
+      "product_id": "PRD-000014",
+      "quantity": 2,
+      "unit_price": 899.8,
+      "total_amount": 1799.6,
+      "order_date": "2024-07-27",
+      "status": "pending"
+    },
+    {
+      "order_id": "ORD-000047",
+      "user_id": "USR-000010",
+      "product_id": "PRD-000014",
+      "quantity": 5,
+      "unit_price": 899.8,
+      "total_amount": 4499.0,
+      "order_date": "2024-09-04",
+      "status": "pending"
+    },
+    {
+      "order_id": "ORD-000048",
+      "user_id": "USR-000019",
+      "product_id": "PRD-000013",
+      "quantity": 1,
+      "unit_price": 729.35,
+      "total_amount": 729.35,
+      "order_date": "2025-12-12",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000049",
+      "user_id": "USR-000022",
+      "product_id": "PRD-000006",
+      "quantity": 1,
+      "unit_price": 930.08,
+      "total_amount": 930.08,
+      "order_date": "2026-11-02",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000050",
+      "user_id": "USR-000001",
+      "product_id": "PRD-000014",
+      "quantity": 4,
+      "unit_price": 899.8,
+      "total_amount": 3599.2,
+      "order_date": "2026-09-30",
+      "status": null
+    },
+    {
+      "order_id": "ORD-000051",
+      "user_id": "USR-000012",
+      "product_id": "PRD-000011",
+      "quantity": 4,
+      "unit_price": 981.2,
+      "total_amount": 3924.8,
+      "order_date": "2024-11-09",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000052",
+      "user_id": "USR-000024",
+      "product_id": "PRD-000009",
+      "quantity": 3,
+      "unit_price": 351.6,
+      "total_amount": 1054.8,
+      "order_date": "2026-09-17",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000053",
+      "user_id": "USR-000027",
+      "product_id": "PRD-000012",
+      "quantity": 5,
+      "unit_price": 263.42,
+      "total_amount": 1317.1,
+      "order_date": "2025-07-03",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000054",
+      "user_id": "USR-000008",
+      "product_id": "PRD-000014",
+      "quantity": 1,
+      "unit_price": 899.8,
+      "total_amount": 899.8,
+      "order_date": "2025-07-25",
+      "status": "shipped"
+    },
+    {
+      "order_id": "ORD-000055",
+      "user_id": "USR-000008",
+      "product_id": "PRD-000013",
+      "quantity": 4,
+      "unit_price": 729.35,
+      "total_amount": 2917.4,
+      "order_date": "2026-02-15",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000056",
+      "user_id": "USR-000016",
+      "product_id": "PRD-000014",
+      "quantity": 3,
+      "unit_price": 899.8,
+      "total_amount": 2699.4,
+      "order_date": "2025-01-07",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000057",
+      "user_id": "USR-000012",
+      "product_id": "PRD-000013",
+      "quantity": -3,
+      "unit_price": 729.35,
+      "total_amount": 2188.05,
+      "order_date": "2025-11-28",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000058",
+      "user_id": "USR-000020",
+      "product_id": "PRD-000012",
+      "quantity": 3,
+      "unit_price": 263.42,
+      "total_amount": 790.26,
+      "order_date": "2024-01-21",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000059",
+      "user_id": "USR-000007",
+      "product_id": "PRD-000002",
+      "quantity": 2,
+      "unit_price": 78.01,
+      "total_amount": 156.02,
+      "order_date": "2026-04-12",
+      "status": "completed"
+    },
+    {
+      "order_id": "ORD-000060",
+      "user_id": "USR-000025",
+      "product_id": "PRD-000004",
+      "quantity": 4,
+      "unit_price": 972.27,
+      "total_amount": 3889.08,
+      "order_date": "2026-10-02",
+      "status": "completed"
+    }
+  ],
+  "transactions": [
+    {
+      "transaction_id": "TXN-000001",
+      "order_id": "ORD-000002",
+      "amount": 790.26,
+      "payment_method": "credit_card",
+      "status": null,
+      "transaction_date": "2026-11-04T00:24:00"
+    },
+    {
+      "transaction_id": "TXN-000002",
+      "order_id": "ORD-000016",
+      "amount": -925.79,
+      "payment_method": "debit_card",
+      "status": "success",
+      "transaction_date": "2026-07-23T01:19:00"
+    },
+    {
+      "transaction_id": "TXN-000003",
+      "order_id": "ORD-000036",
+      "amount": 3703.16,
+      "payment_method": "credit_card",
+      "status": "refunded",
+      "transaction_date": "2025-07-23T02:16:00"
+    },
+    {
+      "transaction_id": "TXN-000004",
+      "order_id": "ORD-000036",
+      "amount": 3703.16,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2025-07-23T01:25:00"
+    },
+    {
+      "transaction_id": "TXN-000005",
+      "order_id": "ORD-000020",
+      "amount": 1153.14,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2025-05-21T01:05:00"
+    },
+    {
+      "transaction_id": "TXN-000006",
+      "order_id": "ORD-000021",
+      "amount": 3646.75,
+      "payment_method": "debit_card",
+      "status": "refunded",
+      "transaction_date": "2026-09-19T00:31:00"
+    },
+    {
+      "transaction_id": "TXN-000007",
+      "order_id": "ORD-000045",
+      "amount": 3698.8,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2025-02-10T00:48:00"
+    },
+    {
+      "transaction_id": "TXN-000008",
+      "order_id": "ORD-000018",
+      "amount": 1921.9,
+      "payment_method": "bank_transfer",
+      "status": "success",
+      "transaction_date": "2026-10-30T02:31:00"
+    },
+    {
+      "transaction_id": "TXN-000009",
+      "order_id": "ORD-000019",
+      "amount": 1406.4,
+      "payment_method": "paypal",
+      "status": "success",
+      "transaction_date": "2024-11-21T00:26:00"
+    },
+    {
+      "transaction_id": "TXN-000010",
+      "order_id": "ORD-000024",
+      "amount": -1849.4,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2025-03-14T00:46:00"
+    },
+    {
+      "transaction_id": "TXN-000011",
+      "order_id": "ORD-000009",
+      "amount": -4906.0,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2025-11-17T01:11:00"
+    },
+    {
+      "transaction_id": "TXN-000012",
+      "order_id": "ORD-000019",
+      "amount": 1406.4,
+      "payment_method": null,
+      "status": "success",
+      "transaction_date": "2024-11-21T02:59:00"
+    },
+    {
+      "transaction_id": "TXN-000013",
+      "order_id": "ORD-000049",
+      "amount": 930.08,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2026-11-02T02:06:00"
+    },
+    {
+      "transaction_id": "TXN-000014",
+      "order_id": "ORD-000019",
+      "amount": 1406.4,
+      "payment_method": null,
+      "status": "success",
+      "transaction_date": "2024-11-21T02:01:00"
+    },
+    {
+      "transaction_id": "TXN-000015",
+      "order_id": "ORD-000004",
+      "amount": 3698.8,
+      "payment_method": "bank_transfer",
+      "status": "success",
+      "transaction_date": "2024-12-22T01:05:00"
+    },
+    {
+      "transaction_id": "TXN-000016",
+      "order_id": "ORD-000053",
+      "amount": 1317.1,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2025-07-03T00:17:00"
+    },
+    {
+      "transaction_id": "TXN-000017",
+      "order_id": "ORD-000041",
+      "amount": -981.2,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2025-03-22T02:56:00"
+    },
+    {
+      "transaction_id": "TXN-000018",
+      "order_id": "ORD-000037",
+      "amount": 2774.1,
+      "payment_method": "credit_card",
+      "status": null,
+      "transaction_date": "2024-06-16T01:18:00"
+    },
+    {
+      "transaction_id": "TXN-000019",
+      "order_id": "ORD-000036",
+      "amount": 3703.16,
+      "payment_method": "debit_card",
+      "status": "success",
+      "transaction_date": "2025-07-23T01:47:00"
+    },
+    {
+      "transaction_id": "TXN-000020",
+      "order_id": "ORD-000015",
+      "amount": 753.2,
+      "payment_method": "credit_card",
+      "status": "failed",
+      "transaction_date": "2026-08-09T02:14:00"
+    },
+    {
+      "transaction_id": "TXN-000021",
+      "order_id": "ORD-000020",
+      "amount": 1153.14,
+      "payment_method": "bank_transfer",
+      "status": "success",
+      "transaction_date": "2025-05-21T02:31:00"
+    },
+    {
+      "transaction_id": "TXN-000022",
+      "order_id": "ORD-000040",
+      "amount": 899.8,
+      "payment_method": "debit_card",
+      "status": "success",
+      "transaction_date": "2024-11-08T00:16:00"
+    },
+    {
+      "transaction_id": "TXN-000023",
+      "order_id": "ORD-000049",
+      "amount": 930.08,
+      "payment_method": "debit_card",
+      "status": "success",
+      "transaction_date": "2026-11-02T00:54:00"
+    },
+    {
+      "transaction_id": "TXN-000024",
+      "order_id": "ORD-000006",
+      "amount": -4623.5,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2025-10-21T00:41:00"
+    },
+    {
+      "transaction_id": "TXN-000025",
+      "order_id": "ORD-000011",
+      "amount": 264.16,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2025-05-16T00:01:00"
+    },
+    {
+      "transaction_id": "TXN-000026",
+      "order_id": "ORD-000031",
+      "amount": 3924.8,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2024-12-04T01:15:00"
+    },
+    {
+      "transaction_id": "TXN-000027",
+      "order_id": "ORD-000019",
+      "amount": -1406.4,
+      "payment_method": null,
+      "status": "success",
+      "transaction_date": "2024-11-21T03:00:00"
+    },
+    {
+      "transaction_id": "TXN-000028",
+      "order_id": "ORD-000015",
+      "amount": 753.2,
+      "payment_method": "paypal",
+      "status": "success",
+      "transaction_date": "2026-08-09T01:08:00"
+    },
+    {
+      "transaction_id": "TXN-000029",
+      "order_id": "ORD-000043",
+      "amount": 263.42,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2024-12-01T00:51:00"
+    },
+    {
+      "transaction_id": "TXN-000030",
+      "order_id": "ORD-000042",
+      "amount": 2188.05,
+      "payment_method": "bank_transfer",
+      "status": "success",
+      "transaction_date": "2024-12-09T00:39:00"
+    },
+    {
+      "transaction_id": "TXN-000031",
+      "order_id": "ORD-000005",
+      "amount": 4623.5,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2024-01-01T00:16:00"
+    },
+    {
+      "transaction_id": "TXN-000032",
+      "order_id": "ORD-000048",
+      "amount": 729.35,
+      "payment_method": "bank_transfer",
+      "status": "success",
+      "transaction_date": "2025-12-12T02:26:00"
+    },
+    {
+      "transaction_id": "TXN-000033",
+      "order_id": "ORD-000030",
+      "amount": 3698.8,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2024-02-29T02:57:00"
+    },
+    {
+      "transaction_id": "TXN-000034",
+      "order_id": "ORD-000018",
+      "amount": 1921.9,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2026-10-30T02:09:00"
+    },
+    {
+      "transaction_id": "TXN-000035",
+      "order_id": "ORD-000039",
+      "amount": 729.35,
+      "payment_method": "paypal",
+      "status": "success",
+      "transaction_date": "2024-03-04T00:11:00"
+    },
+    {
+      "transaction_id": "TXN-000036",
+      "order_id": "ORD-000039",
+      "amount": 729.35,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2024-03-04T01:05:00"
+    },
+    {
+      "transaction_id": "TXN-000037",
+      "order_id": "ORD-000044",
+      "amount": 280.76,
+      "payment_method": "debit_card",
+      "status": "success",
+      "transaction_date": "2025-09-30T02:28:00"
+    },
+    {
+      "transaction_id": "TXN-000038",
+      "order_id": "ORD-000049",
+      "amount": 930.08,
+      "payment_method": "paypal",
+      "status": "success",
+      "transaction_date": "2026-11-02T02:53:00"
+    },
+    {
+      "transaction_id": "TXN-000039",
+      "order_id": "ORD-000049",
+      "amount": 930.08,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2026-11-02T00:45:00"
+    },
+    {
+      "transaction_id": "TXN-000040",
+      "order_id": "ORD-000059",
+      "amount": 156.02,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2026-04-12T01:12:00"
+    },
+    {
+      "transaction_id": "TXN-000041",
+      "order_id": "ORD-000041",
+      "amount": 981.2,
+      "payment_method": "bank_transfer",
+      "status": "success",
+      "transaction_date": "2025-03-22T02:06:00"
+    },
+    {
+      "transaction_id": "TXN-000042",
+      "order_id": "ORD-000027",
+      "amount": 263.42,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2026-02-18T01:26:00"
+    },
+    {
+      "transaction_id": "TXN-000043",
+      "order_id": "ORD-000011",
+      "amount": 264.16,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2025-05-16T01:25:00"
+    },
+    {
+      "transaction_id": "TXN-000044",
+      "order_id": "ORD-000043",
+      "amount": 263.42,
+      "payment_method": "paypal",
+      "status": "success",
+      "transaction_date": "2024-12-01T01:43:00"
+    },
+    {
+      "transaction_id": "TXN-000045",
+      "order_id": "ORD-000030",
+      "amount": 3698.8,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2024-02-29T00:23:00"
+    },
+    {
+      "transaction_id": "TXN-000046",
+      "order_id": "ORD-000050",
+      "amount": 3599.2,
+      "payment_method": "paypal",
+      "status": "success",
+      "transaction_date": "2026-09-30T01:44:00"
+    },
+    {
+      "transaction_id": "TXN-000047",
+      "order_id": "ORD-000001",
+      "amount": 2777.37,
+      "payment_method": null,
+      "status": "success",
+      "transaction_date": "2025-10-04T02:49:00"
+    },
+    {
+      "transaction_id": "TXN-000048",
+      "order_id": "ORD-000004",
+      "amount": 3698.8,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2024-12-22T00:49:00"
+    },
+    {
+      "transaction_id": "TXN-000049",
+      "order_id": "ORD-000032",
+      "amount": 753.2,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2024-02-25T02:41:00"
+    },
+    {
+      "transaction_id": "TXN-000050",
+      "order_id": "ORD-000018",
+      "amount": 1921.9,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2026-10-30T02:21:00"
+    },
+    {
+      "transaction_id": "TXN-000051",
+      "order_id": "ORD-000057",
+      "amount": 2188.05,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2025-11-28T02:59:00"
+    },
+    {
+      "transaction_id": "TXN-000052",
+      "order_id": "ORD-000041",
+      "amount": 981.2,
+      "payment_method": "paypal",
+      "status": "success",
+      "transaction_date": "2025-03-22T02:36:00"
+    },
+    {
+      "transaction_id": "TXN-000053",
+      "order_id": "ORD-000020",
+      "amount": 1153.14,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2025-05-21T02:22:00"
+    },
+    {
+      "transaction_id": "TXN-000054",
+      "order_id": "ORD-000015",
+      "amount": 753.2,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2026-08-09T00:30:00"
+    },
+    {
+      "transaction_id": "TXN-000055",
+      "order_id": "ORD-000054",
+      "amount": 899.8,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2025-07-25T00:40:00"
+    },
+    {
+      "transaction_id": "TXN-000056",
+      "order_id": "ORD-000033",
+      "amount": 280.76,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2024-06-20T01:10:00"
+    },
+    {
+      "transaction_id": "TXN-000057",
+      "order_id": "ORD-000031",
+      "amount": 3924.8,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2024-12-04T01:03:00"
+    },
+    {
+      "transaction_id": "TXN-000058",
+      "order_id": "ORD-000013",
+      "amount": 561.52,
+      "payment_method": "credit_card",
+      "status": "failed",
+      "transaction_date": "2026-02-25T02:34:00"
+    },
+    {
+      "transaction_id": "TXN-000059",
+      "order_id": "ORD-000056",
+      "amount": 2699.4,
+      "payment_method": "credit_card",
+      "status": "success",
+      "transaction_date": "2025-01-07T00:18:00"
+    },
+    {
+      "transaction_id": "TXN-000060",
+      "order_id": "ORD-000027",
+      "amount": 263.42,
+      "payment_method": "bank_transfer",
+      "status": "success",
+      "transaction_date": "2026-02-18T01:28:00"
+    }
+  ]
+}

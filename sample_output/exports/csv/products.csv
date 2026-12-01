@@ -1,0 +1,16 @@
+product_id,name,category,price,stock_quantity,status
+PRD-000001,Classic Scarf,clothing,264.16,361,active
+PRD-000002,Wireless Webcam,electronics,78.01,18,active
+PRD-000003,Wireless Jacket,clothing,-150.64,157,active
+PRD-000004,Premium Water Bottle,sports,972.27,107,active
+PRD-000005,Ultra Guidebook,books,355.61,498,active
+PRD-000006,Wireless Speaker,electronics,930.08,451,active
+PRD-000007,Smart Speaker,electronics,924.7,136,active
+PRD-000008,Premium Guidebook,books,384.38,113,active
+PRD-000009,Portable Dumbbell Set,,351.6,12,active
+PRD-000010,Compact Pillow,home,280.76,179,active
+PRD-000011,,home,981.2,480,active
+PRD-000012,Essential Board Game,toys,263.42,19,active
+PRD-000013,Heavy-Duty Rug,home,729.35,310,discontinued
+PRD-000014,Portable Charger,electronics,899.8,-22,active
+PRD-000015,Ultra Speaker,electronics,925.79,186,active
